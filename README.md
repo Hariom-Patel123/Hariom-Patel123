@@ -1,42 +1,42 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F2FE,35:4FACFE,70:7367F0,100:FF6B6B&height=230&section=header&text=Hariom%20Patel&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=B.Tech%20AI%20Student%20%7C%20Data%20Analytics%20%7C%20EDA%20%7C%20ML%20%7C%20C%2B%2B%20DSA&descAlignY=60&descSize=17" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F5D4,33:00BBF9,66:9B5DE5,100:F15BB5&height=240&section=header&text=Hariom%20Patel&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=B.Tech%20AI%20Student%20%7C%20Data%20Analytics%20%7C%20EDA%20%7C%20ML%20%7C%20C%2B%2B%20DSA&descAlignY=58&descSize=18" width="100%" />
 </div>
 
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=00F2FE&center=true&vCenter=true&width=800&lines=Hey+there%2C+I'm+Hariom+Patel+%F0%9F%91%8B;B.Tech+Artificial+Intelligence+Student+%F0%9F%8E%93;Turning+Raw+Data+into+Insights+with+EDA+%26+Analytics+%F0%9F%93%8A;Mastering+NumPy%2C+Pandas%2C+Scikit-Learn+%26+TensorFlow+%F0%9F%A4%96;Grinding+Data+Structures+%26+Algorithms+in+C%2B%2B+%26+Python+%E2%9A%A1;Building+Intelligent+Systems+That+Solve+Real+Problems+%F0%9F%9A%80" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=23&duration=2600&pause=850&color=00F5D4&center=true&vCenter=true&width=820&lines=Hey+there%2C+I'm+Hariom+Patel+%F0%9F%91%8B;B.Tech+Artificial+Intelligence+Student+%F0%9F%8E%93;Turning+Raw+Data+into+Insights+with+EDA+%26+Analytics+%F0%9F%93%8A;Engineering+with+NumPy%2C+Pandas%2C+Scikit-Learn+%26+TensorFlow+%F0%9F%A4%96;Grinding+Data+Structures+%26+Algorithms+in+C%2B%2B+%26+Python+%E2%9A%A1;Building+Intelligent+AI+Systems+That+Solve+Real+Problems+%F0%9F%9A%80" alt="Typing SVG" />
   </a>
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=Hariom-Patel123&label=PROFILE+VIEWS&color=7367F0&style=for-the-badge" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/Hariom-Patel123?label=FOLLOWERS&style=for-the-badge&color=00F2FE&logo=github" alt="Followers" />
-  <img src="https://img.shields.io/github/stars/Hariom-Patel123?label=STARS&style=for-the-badge&color=FF6B6B&logo=github" alt="Stars" />
-  <img src="https://img.shields.io/badge/B.Tech-Artificial_Intelligence-4FACFE?style=for-the-badge&logo=academia&logoColor=white" alt="Student" />
-  <img src="https://img.shields.io/badge/Open_To-Internships_%26_Collabs-00C853?style=for-the-badge&logo=rocket&logoColor=white" alt="Open to Internships" />
+  <img src="https://komarev.com/ghpvc/?username=Hariom-Patel123&label=PROFILE+VIEWS&color=9B5DE5&style=for-the-badge" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/Hariom-Patel123?label=FOLLOWERS&style=for-the-badge&color=00BBF9&logo=github" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/Hariom-Patel123?label=STARS&style=for-the-badge&color=F15BB5&logo=github" alt="Stars" />
+  <img src="https://img.shields.io/badge/B.Tech-Artificial_Intelligence-00F5D4?style=for-the-badge&logo=academia&logoColor=000000" alt="B.Tech AI" />
+  <img src="https://img.shields.io/badge/Open_To-AI_%26_Data_Internships-00E676?style=for-the-badge&logo=rocket&logoColor=000000" alt="Open To Internships" />
 </div>
 
 <br/>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
 
-## <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Waving%20hand/3D/waving_hand_3d.png" width="32"/> About Me
+## <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Waving%20hand/3D/waving_hand_3d.png" width="34"/> **About Me**
 
 <img align="right" alt="Futuristic Coding Workspace" width="330" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
 
-- <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Graduation%20cap/3D/graduation_cap_3d.png" width="20"/> Pursuing **B.Tech in Artificial Intelligence** — building strong foundations in AI, ML & Core CS
-- <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Bar%20chart/3D/bar_chart_3d.png" width="20"/> Extracting actionable insights through **Exploratory Data Analysis (EDA)** & **Data Analytics**
-- <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Laptop/3D/laptop_3d.png" width="20"/> Practicing **Data Structures & Algorithms** in **C++** and **Python**
-- <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Brain/3D/brain_3d.png" width="20"/> Core Ecosystem: **NumPy, Pandas, Matplotlib, Seaborn, Scikit-Learn, TensorFlow & PyTorch**
-- <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Rocket/3D/rocket_3d.png" width="20"/> Mission: **Build intelligent, data-driven systems that solve real-world problems**
-- <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Fire/3D/fire_3d.png" width="20"/> Actively preparing for **Python, Data Analytics & AI/ML internships**
+- <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Graduation%20cap/3D/graduation_cap_3d.png" width="22"/> **Pursuing B.Tech in Artificial Intelligence — building deep fundamentals in AI, ML & Core CS**
+- <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Bar%20chart/3D/bar_chart_3d.png" width="22"/> **Uncovering patterns & actionable insights through Exploratory Data Analysis (EDA) & Data Analytics**
+- <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Laptop/3D/laptop_3d.png" width="22"/> **Practicing Data Structures & Algorithms daily in C++ and Python**
+- <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Brain/3D/brain_3d.png" width="22"/> **Core Stack: NumPy, Pandas, SciPy, Matplotlib, Seaborn, Plotly, Scikit-Learn, TensorFlow & PyTorch**
+- <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Rocket/3D/rocket_3d.png" width="22"/> **Mission: Build intelligent, data-driven systems that solve high-impact real-world problems**
+- <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Fire/3D/fire_3d.png" width="22"/> **Actively preparing for Python, Data Analytics & AI/ML internships**
 
 <br clear="right"/>
 
 ```python
-class StudentDeveloper:
+class HariomPatel:
     def __init__(self):
         self.name = "Hariom Patel"
         self.github = "Hariom-Patel123"
@@ -47,55 +47,55 @@ class StudentDeveloper:
             "Pandas",
             "Exploratory Data Analysis (EDA)",
             "Data Cleaning & Wrangling",
-            "Matplotlib & Seaborn",
+            "Matplotlib, Seaborn & Plotly",
             "Statistical Analysis"
         ]
-        self.ai_ml_stack = [
+        self.ai_ml_vision = [
             "Scikit-Learn",
             "TensorFlow",
             "PyTorch",
+            "Keras",
             "OpenCV",
-            "Feature Engineering",
-            "Model Evaluation"
+            "Feature Engineering"
         ]
-        self.cs_fundamentals = ["DSA", "OOP", "DBMS", "OS", "Probability & Statistics"]
+        self.cs_core = ["DSA", "OOP", "Probability & Statistics", "Algorithms", "DBMS"]
 
     def workflow(self):
         return "Raw Data -> Cleaning -> EDA -> Visualization -> Feature Engineering -> ML Model"
 
-    def goal(self):
-        return "Learn deeply, ship practical projects, and engineer impactful AI systems."
+    def motto(self):
+        return "Analyze deeply, code cleanly, and engineer intelligent systems."
 
-student = StudentDeveloper()
-print(student.workflow())
+profile = HariomPatel()
+print(profile.workflow())
 ```
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
 
-## <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Microscope/3D/microscope_3d.png" width="32"/> Core Technical Pillars
+## <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Microscope/3D/microscope_3d.png" width="34"/> **Core Technical Pillars**
 
 <div align="center">
   <table>
     <tr>
       <td align="center" width="25%">
-        <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Bar%20chart/3D/bar_chart_3d.png" width="44" /><br/>
+        <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Bar%20chart/3D/bar_chart_3d.png" width="46" /><br/>
         <b>Data Analytics & EDA</b><br/>
-        <sub>Cleaning messy datasets, statistical profiling, anomaly detection & visual storytelling</sub>
+        <b><sub>Cleaning raw datasets, statistical profiling, anomaly detection & visual storytelling</sub></b>
       </td>
       <td align="center" width="25%">
-        <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Robot/3D/robot_3d.png" width="44" /><br/>
+        <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Robot/3D/robot_3d.png" width="46" /><br/>
         <b>AI & Machine Learning</b><br/>
-        <sub>Supervised & unsupervised models, feature engineering, neural nets & vision</sub>
+        <b><sub>Supervised & unsupervised models, feature engineering, tuning & evaluation</sub></b>
       </td>
       <td align="center" width="25%">
-        <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/High%20voltage/3D/high_voltage_3d.png" width="44" /><br/>
+        <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Eyes/3D/eyes_3d.png" width="46" /><br/>
+        <b>Deep Learning & Vision</b><br/>
+        <b><sub>Neural networks, CNNs, OpenCV pipelines & real-time intelligent recognition</sub></b>
+      </td>
+      <td align="center" width="25%">
+        <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/High%20voltage/3D/high_voltage_3d.png" width="46" /><br/>
         <b>C++ & Python DSA</b><br/>
-        <sub>Algorithmic thinking, time-space optimization & competitive problem solving</sub>
-      </td>
-      <td align="center" width="25%">
-        <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Laptop/3D/laptop_3d.png" width="44" /><br/>
-        <b>Backend & Databases</b><br/>
-        <sub>Relational SQL schemas, Python Flask APIs & interactive web dashboards</sub>
+        <b><sub>Algorithmic thinking, time-space optimization & competitive problem solving</sub></b>
       </td>
     </tr>
   </table>
@@ -103,23 +103,203 @@ print(student.workflow())
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
 
-## <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Chart%20increasing/3D/chart_increasing_3d.png" width="32"/> Data Analytics & EDA Pipeline
+## <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Gear/3D/gear_3d.png" width="34"/> **Official Tech Stack & Data Arsenal**
 
 <div align="center">
 
-| Stage | Workflow Objective | Techniques Applied | Primary Tools |
-| :--- | :--- | :--- | :--- |
-| **01. Data Ingestion** | Load structured & semi-structured sources | CSV, Excel, JSON, SQL queries | `Pandas` `MySQL` `Python` |
-| **02. Data Profiling** | Inspect schema, shape & summary metrics | `.info()`, `.describe()`, cardinality checks | `Pandas` `NumPy` |
-| **03. Data Cleaning** | Eliminate noise and structural errors | Imputation, deduplication, IQR outlier capping | `Pandas` `NumPy` |
-| **04. Exploratory Analysis** | Uncover hidden patterns & correlations | Univariate, bivariate & multivariate analysis | `Pandas` `SciPy` `Jupyter` |
-| **05. Data Visualization** | Communicate clear visual narratives | Heatmaps, pairplots, distributions, boxplots | `Matplotlib` `Seaborn` `Plotly` |
-| **06. Predictive Modeling** | Train, tune & validate ML pipelines | Scaling, encoding, cross-validation, metrics | `Scikit-Learn` `TensorFlow` |
+### **💻 Programming Languages & Querying**
+
+<table>
+  <tr>
+    <td align="center" width="110">
+      <a href="https://www.python.org">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="52" height="52" alt="Python" />
+      </a>
+    </td>
+    <td align="center" width="110">
+      <a href="https://isocpp.org">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" width="52" height="52" alt="C++" />
+      </a>
+    </td>
+    <td align="center" width="110">
+      <a href="https://www.mysql.com">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="52" height="52" alt="MySQL" />
+      </a>
+    </td>
+    <td align="center" width="110">
+      <a href="https://developer.mozilla.org/en-US/docs/Web/HTML">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="52" height="52" alt="HTML5" />
+      </a>
+    </td>
+    <td align="center" width="110">
+      <a href="https://developer.mozilla.org/en-US/docs/Web/CSS">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="52" height="52" alt="CSS3" />
+      </a>
+    </td>
+    <td align="center" width="110">
+      <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="52" height="52" alt="JavaScript" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+### **📊 Data Analytics, EDA & Visualization**
+
+<table>
+  <tr>
+    <td align="center" width="110">
+      <a href="https://numpy.org">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="52" height="52" alt="NumPy" />
+      </a>
+    </td>
+    <td align="center" width="110">
+      <a href="https://pandas.pydata.org">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="52" height="52" alt="Pandas" />
+      </a>
+    </td>
+    <td align="center" width="110">
+      <a href="https://scipy.org">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/b/b2/SCIPY_2.svg" width="52" height="52" alt="SciPy" />
+      </a>
+    </td>
+    <td align="center" width="110">
+      <a href="https://matplotlib.org">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" width="52" height="52" alt="Matplotlib" />
+      </a>
+    </td>
+    <td align="center" width="110">
+      <a href="https://seaborn.pydata.org">
+        <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" width="52" height="52" alt="Seaborn" />
+      </a>
+    </td>
+    <td align="center" width="110">
+      <a href="https://plotly.com">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/plotly/plotly-original.svg" width="52" height="52" alt="Plotly" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+### **🤖 Artificial Intelligence, Machine Learning & Computer Vision**
+
+<table>
+  <tr>
+    <td align="center" width="120">
+      <a href="https://scikit-learn.org">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" width="52" height="52" alt="Scikit-Learn" />
+      </a>
+    </td>
+    <td align="center" width="120">
+      <a href="https://www.tensorflow.org">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original.svg" width="52" height="52" alt="TensorFlow" />
+      </a>
+    </td>
+    <td align="center" width="120">
+      <a href="https://pytorch.org">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" width="52" height="52" alt="PyTorch" />
+      </a>
+    </td>
+    <td align="center" width="120">
+      <a href="https://keras.io">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/keras/keras-original.svg" width="52" height="52" alt="Keras" />
+      </a>
+    </td>
+    <td align="center" width="120">
+      <a href="https://opencv.org">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/opencv/opencv-original.svg" width="52" height="52" alt="OpenCV" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+### **🧰 Notebooks, Data Platforms & Developer Tools**
+
+<table>
+  <tr>
+    <td align="center" width="100">
+      <a href="https://jupyter.org">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" width="50" height="50" alt="Jupyter" />
+      </a>
+    </td>
+    <td align="center" width="100">
+      <a href="https://colab.research.google.com">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/d/d0/Google_Colaboratory_SVG_Logo.svg" width="50" height="50" alt="Google Colab" />
+      </a>
+    </td>
+    <td align="center" width="100">
+      <a href="https://www.anaconda.com">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/anaconda/anaconda-original.svg" width="50" height="50" alt="Anaconda" />
+      </a>
+    </td>
+    <td align="center" width="100">
+      <a href="https://www.kaggle.com">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kaggle/kaggle-original.svg" width="50" height="50" alt="Kaggle" />
+      </a>
+    </td>
+    <td align="center" width="100">
+      <a href="https://code.visualstudio.com">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="50" height="50" alt="VS Code" />
+      </a>
+    </td>
+    <td align="center" width="100">
+      <a href="https://git-scm.com">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="50" height="50" alt="Git" />
+      </a>
+    </td>
+    <td align="center" width="100">
+      <a href="https://github.com">
+        <img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons/icons/Github-Dark.svg" width="50" height="50" alt="GitHub" />
+      </a>
+    </td>
+  </tr>
+</table>
 
 </div>
 
+<br/>
+
+<div align="center">
+
+| **Skill Domain** | **Proficiency Meter** | **Level** |
+| :--- | :--- | :--- |
+| **Python & Data Scripting** | **`█████████░`** | **90%** |
+| **NumPy, Pandas & EDA** | **`████████░░`** | **85%** |
+| **C++ & Data Structures** | **`████████░░`** | **80%** |
+| **Data Visualization (Matplotlib / Seaborn / Plotly)** | **`████████░░`** | **80%** |
+| **SQL & Analytical Querying** | **`███████░░░`** | **75%** |
+| **Machine Learning (Scikit-Learn)** | **`███████░░░`** | **70%** |
+| **Deep Learning & Computer Vision** | **`██████░░░░`** | **65%** |
+
+</div>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
+
+## <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Chart%20increasing/3D/chart_increasing_3d.png" width="34"/> **Data Analytics & EDA Pipeline**
+
+<div align="center">
+
+| **Stage** | **Workflow Objective** | **Techniques Applied** | **Core Stack** |
+| :--- | :--- | :--- | :--- |
+| **01. Data Ingestion** | **Load structured & semi-structured sources** | **CSV, Excel, JSON, SQL datasets** | **Pandas • MySQL • Python** |
+| **02. Data Profiling** | **Inspect schema, shape & summary metrics** | **`.info()`, `.describe()`, cardinality audits** | **Pandas • NumPy** |
+| **03. Data Cleaning** | **Eliminate noise & structural inconsistencies** | **Imputation, deduplication, IQR outlier capping** | **Pandas • NumPy** |
+| **04. Exploratory Analysis** | **Uncover hidden distributions & correlations** | **Univariate, bivariate & multivariate EDA** | **Pandas • SciPy • Jupyter** |
+| **05. Data Visualization** | **Deliver clear visual narratives** | **Heatmaps, pairplots, boxplots & trend lines** | **Matplotlib • Seaborn • Plotly** |
+| **06. Predictive Modeling** | **Train, tune & validate ML architectures** | **Scaling, encoding, cross-validation, metrics** | **Scikit-Learn • TensorFlow** |
+
+</div>
+
+<br/>
+
 <details>
-<summary><b>⚡ Click to Expand: Standard Python EDA Starter Blueprint</b></summary>
+<summary><b>⚡ Click to Expand: Python EDA Starter Engine</b></summary>
 <br/>
 
 ```python
@@ -128,17 +308,17 @@ import pandas as pd
 import matplotlib.pyplot as plt
 import seaborn as sns
 
-def quick_eda(filepath):
+def run_eda(filepath):
     df = pd.read_csv(filepath)
     print(f"Dataset Shape: {df.shape}")
     print("\nMissing Values:\n", df.isnull().sum()[df.isnull().sum() > 0])
     print("\nDuplicate Rows:", df.duplicated().sum())
-    print("\nStatistical Summary:\n", df.describe(include="all").T)
+    print("\nSummary Metrics:\n", df.describe(include="all").T)
 
-    numeric_cols = df.select_dtypes(include=np.number)
-    if not numeric_cols.empty:
+    numeric_df = df.select_dtypes(include=np.number)
+    if not numeric_df.empty:
         plt.figure(figsize=(10, 6))
-        sns.heatmap(numeric_cols.corr(), annot=True, cmap="coolwarm", fmt=".2f")
+        sns.heatmap(numeric_df.corr(), annot=True, cmap="mako", fmt=".2f")
         plt.title("Feature Correlation Matrix")
         plt.tight_layout()
         plt.show()
@@ -148,113 +328,59 @@ def quick_eda(filepath):
 </details>
 
 <details>
-<summary><b>📊 Click to Expand: NumPy & Pandas Analytics Quick Reference</b></summary>
+<summary><b>📊 Click to Expand: NumPy & Pandas High-Speed Analytics Cheatsheet</b></summary>
 <br/>
 
-| Operation | Library | Go-To Pattern |
+| **Operation** | **Library** | **Go-To Pattern** |
 | :--- | :--- | :--- |
-| **Vectorized Math & Masking** | `NumPy` | `np.where(arr > threshold, 1, 0)` |
-| **Reshaping & Broadcasting** | `NumPy` | `arr.reshape(-1, 1)` & `np.linalg.norm()` |
-| **Missing Value Audit** | `Pandas` | `df.isna().mean().sort_values(ascending=False)` |
-| **Group Aggregation** | `Pandas` | `df.groupby("col").agg({"val": ["mean", "median", "count"]})` |
-| **Outlier Detection (IQR)** | `Pandas` | `Q1, Q3 = df[c].quantile([0.25, 0.75]); IQR = Q3 - Q1` |
-| **Feature Correlation** | `Pandas` | `df.corr(numeric_only=True)["target"].sort_values(ascending=False)` |
+| **Vectorized Conditional Logic** | **NumPy** | **`np.where(arr > threshold, 1, 0)`** |
+| **Matrix Norms & Reshaping** | **NumPy** | **`arr.reshape(-1, 1)` & `np.linalg.norm(arr)`** |
+| **Missing Value Percentage** | **Pandas** | **`df.isna().mean().mul(100).sort_values(ascending=False)`** |
+| **Multi-Metric Aggregation** | **Pandas** | **`df.groupby("col").agg({"val": ["mean", "median", "count"]})`** |
+| **IQR Outlier Detection** | **Pandas** | **`Q1, Q3 = df[c].quantile([0.25, 0.75]); IQR = Q3 - Q1`** |
+| **Target Correlation Ranking** | **Pandas** | **`df.corr(numeric_only=True)["target"].sort_values(ascending=False)`** |
+
+</details>
+
+<details>
+<summary><b>⚡ Click to Expand: C++ Competitive DSA Fast Template</b></summary>
+<br/>
+
+```cpp
+#include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);
+
+    int t = 1;
+    cin >> t;
+    while (t--) {
+    }
+    return 0;
+}
+```
 
 </details>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
 
-## <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Gear/3D/gear_3d.png" width="32"/> Tech Stack & Data Toolkit
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,mysql,html,css,js,tensorflow,pytorch,sklearn,opencv,flask,vscode,git,github&perline=14" />
-</div>
-
-<br/>
-
-<div align="center">
-
-### 💻 Languages & Core Web
-<a href="https://www.python.org"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="52" height="52" alt="Python"/></a>&nbsp;&nbsp;
-<a href="https://isocpp.org"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="52" height="52" alt="C++"/></a>&nbsp;&nbsp;
-<a href="https://www.mysql.com"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="52" height="52" alt="MySQL"/></a>&nbsp;&nbsp;
-<a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="52" height="52" alt="HTML5"/></a>&nbsp;&nbsp;
-<a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="52" height="52" alt="CSS3"/></a>&nbsp;&nbsp;
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="52" height="52" alt="JavaScript"/></a>
-
-<br/>
-
-### 📊 Data Analytics, EDA & AI/ML Stack
-<a href="https://numpy.org"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="52" height="52" alt="NumPy"/></a>&nbsp;&nbsp;
-<a href="https://pandas.pydata.org"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="52" height="52" alt="Pandas"/></a>&nbsp;&nbsp;
-<a href="https://matplotlib.org"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" width="52" height="52" alt="Matplotlib"/></a>&nbsp;&nbsp;
-<a href="https://scikit-learn.org"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" width="52" height="52" alt="Scikit-learn"/></a>&nbsp;&nbsp;
-<a href="https://www.tensorflow.org"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" width="52" height="52" alt="TensorFlow"/></a>&nbsp;&nbsp;
-<a href="https://pytorch.org"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" width="52" height="52" alt="PyTorch"/></a>&nbsp;&nbsp;
-<a href="https://opencv.org"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" width="52" height="52" alt="OpenCV"/></a>
-
-<br/>
-
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![EDA](https://img.shields.io/badge/Exploratory_Data_Analysis-00C853?style=for-the-badge&logo=plotly&logoColor=white)
-![Data Analytics](https://img.shields.io/badge/Data_Analytics-FF4081?style=for-the-badge&logo=googleanalytics&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white)
-![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
-![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white)
-![Statistics](https://img.shields.io/badge/Statistics_%26_Probability-7367F0?style=for-the-badge&logo=wolfram&logoColor=white)
-
-<br/>
-
-### 🧰 Frameworks, Notebooks & Developer Tools
-<a href="https://flask.palletsprojects.com"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" width="52" height="52" alt="Flask"/></a>&nbsp;&nbsp;
-<a href="https://jupyter.org"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" width="52" height="52" alt="Jupyter"/></a>&nbsp;&nbsp;
-<a href="https://www.anaconda.com"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/anaconda/anaconda-original.svg" width="52" height="52" alt="Anaconda"/></a>&nbsp;&nbsp;
-<a href="https://code.visualstudio.com"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="52" height="52" alt="VS Code"/></a>&nbsp;&nbsp;
-<a href="https://git-scm.com"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="52" height="52" alt="Git"/></a>&nbsp;&nbsp;
-<a href="https://github.com"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="52" height="52" alt="GitHub"/></a>
-
-<br/>
-
-![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter_Notebook-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-</div>
-
-<br/>
-
-<div align="center">
-
-| Skill Domain | Active Proficiency Track | Level |
-| :--- | :--- | :--- |
-| **Python & Scripting** | `█████████░` | **90%** |
-| **NumPy, Pandas & EDA** | `████████░░` | **85%** |
-| **C++ & Data Structures** | `████████░░` | **80%** |
-| **SQL & Database Design** | `███████░░░` | **75%** |
-| **Scikit-Learn & Machine Learning** | `███████░░░` | **70%** |
-| **Deep Learning (TensorFlow / PyTorch)** | `██████░░░░` | **60%** |
-
-</div>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
-
-## <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Rocket/3D/rocket_3d.png" width="32"/> Featured Repositories
+## <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Rocket/3D/rocket_3d.png" width="34"/> **Featured Repositories**
 
 <div align="center">
   <a href="https://github.com/Hariom-Patel123/PANDAS_LIBRARY">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Hariom-Patel123&repo=PANDAS_LIBRARY&theme=tokyonight&bg_color=0D1117&title_color=00F2FE&icon_color=7367F0&border_color=30363D" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Hariom-Patel123&repo=PANDAS_LIBRARY&theme=tokyonight&bg_color=0D1117&title_color=00F5D4&icon_color=9B5DE5&border_color=30363D" />
   </a>
   <a href="https://github.com/Hariom-Patel123/NUMPYLIBRARY">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Hariom-Patel123&repo=NUMPYLIBRARY&theme=tokyonight&bg_color=0D1117&title_color=00F2FE&icon_color=7367F0&border_color=30363D" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Hariom-Patel123&repo=NUMPYLIBRARY&theme=tokyonight&bg_color=0D1117&title_color=00F5D4&icon_color=9B5DE5&border_color=30363D" />
   </a>
   <br/>
   <a href="https://github.com/Hariom-Patel123/DAY_1_DSA">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Hariom-Patel123&repo=DAY_1_DSA&theme=tokyonight&bg_color=0D1117&title_color=00F2FE&icon_color=7367F0&border_color=30363D" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Hariom-Patel123&repo=DAY_1_DSA&theme=tokyonight&bg_color=0D1117&title_color=00F5D4&icon_color=9B5DE5&border_color=30363D" />
   </a>
   <a href="https://github.com/Hariom-Patel123/BANKING-MANAGEMENT-">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Hariom-Patel123&repo=BANKING-MANAGEMENT-&theme=tokyonight&bg_color=0D1117&title_color=00F2FE&icon_color=7367F0&border_color=30363D" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Hariom-Patel123&repo=BANKING-MANAGEMENT-&theme=tokyonight&bg_color=0D1117&title_color=00F5D4&icon_color=9B5DE5&border_color=30363D" />
   </a>
 </div>
 
@@ -262,41 +388,41 @@ def quick_eda(filepath):
 
 <div align="center">
 
-| Repository | Description & Highlights | Domain | Stack |
+| **Repository** | **Description & Highlights** | **Domain** | **Stack** |
 | :--- | :--- | :--- | :--- |
-| [**📊 PANDAS_LIBRARY**](https://github.com/Hariom-Patel123/PANDAS_LIBRARY) | Series, DataFrames, GroupBy aggregations, merging, cleaning & EDA notebooks | `Data Analytics` `EDA` | `Python` `Pandas` `Jupyter` |
-| [**🔢 NUMPYLIBRARY**](https://github.com/Hariom-Patel123/NUMPYLIBRARY) | N-dimensional arrays, broadcasting, vectorization, slicing & linear algebra | `Numerical Computing` | `Python` `NumPy` `Jupyter` |
-| [**⚡ DAY_1_DSA**](https://github.com/Hariom-Patel123/DAY_1_DSA) | Structured C++ Data Structures & Algorithms problem-solving logs | `Algorithms` `DSA` | `C++` `STL` |
-| [**🏦 BANKING-MANAGEMENT-**](https://github.com/Hariom-Patel123/BANKING-MANAGEMENT-) | Account creation, transaction flows & core banking system management | `System Design` | `Core Programming` |
-| [**🛠️ CAI-WORKSHOP**](https://github.com/Hariom-Patel123/CAI-WORKSHOP) | Hands-on technical workshop implementations & web foundations | `Workshop` `Web` | `HTML` `Git` |
+| **[📊 PANDAS_LIBRARY](https://github.com/Hariom-Patel123/PANDAS_LIBRARY)** | **Series, DataFrames, GroupBy aggregations, merging, cleaning & EDA notebooks** | **Data Analytics & EDA** | **Python • Pandas • Jupyter** |
+| **[🔢 NUMPYLIBRARY](https://github.com/Hariom-Patel123/NUMPYLIBRARY)** | **N-dimensional arrays, broadcasting, vectorization, slicing & linear algebra** | **Numerical Computing** | **Python • NumPy • Jupyter** |
+| **[⚡ DAY_1_DSA](https://github.com/Hariom-Patel123/DAY_1_DSA)** | **Structured C++ Data Structures & Algorithms problem-solving logs** | **Algorithms & DSA** | **C++ • STL** |
+| **[🏦 BANKING-MANAGEMENT-](https://github.com/Hariom-Patel123/BANKING-MANAGEMENT-)** | **Account creation, transaction flows & structured banking logic** | **Core Software Logic** | **Programming • Logic** |
+| **[🛠️ CAI-WORKSHOP](https://github.com/Hariom-Patel123/CAI-WORKSHOP)** | **Hands-on technical workshop implementations & collaborative exercises** | **Technical Workshop** | **HTML • Git** |
 
 </div>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
 
-## <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Sparkles/3D/sparkles_3d.png" width="32"/> Current Semester Spotlight
+## <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Sparkles/3D/sparkles_3d.png" width="34"/> **Current Semester Spotlight**
 
 <div align="center">
   <table>
     <tr>
-      <th width="50%">🔨 Currently Building</th>
-      <th width="50%">📚 Currently Mastering</th>
+      <th width="50%"><b>🔨 Currently Building</b></th>
+      <th width="50%"><b>📚 Currently Mastering</b></th>
     </tr>
     <tr>
       <td valign="top">
         <ul>
-          <li>End-to-end <b>Exploratory Data Analysis</b> notebooks on real-world datasets</li>
-          <li>Reusable <b>NumPy & Pandas</b> data preprocessing templates</li>
-          <li><b>Machine Learning</b> & real-time <b>Computer Vision</b> prototypes</li>
-          <li>Daily <b>C++ & Python DSA</b> solution repositories</li>
+          <li><b>End-to-end Exploratory Data Analysis notebooks on real-world datasets</b></li>
+          <li><b>Reusable NumPy & Pandas data cleaning & preprocessing utilities</b></li>
+          <li><b>Machine Learning & real-time Computer Vision AI prototypes</b></li>
+          <li><b>Consistent C++ & Python DSA problem-solving repositories</b></li>
         </ul>
       </td>
       <td valign="top">
         <ul>
-          <li><b>Probability, Statistics & Hypothesis Testing</b> for Data Science</li>
-          <li><b>Design & Analysis of Algorithms</b> and Graph Optimization</li>
-          <li><b>DBMS, Operating Systems & SQL</b> analytical query patterns</li>
-          <li><b>Scikit-Learn Pipelines</b>, Ensembles & Neural Networks</li>
+          <li><b>Probability, Statistics & Hypothesis Testing for Data Science</b></li>
+          <li><b>Design & Analysis of Algorithms and Graph Optimization</b></li>
+          <li><b>Scikit-Learn Pipelines, Ensemble Models & Deep Neural Networks</b></li>
+          <li><b>Advanced SQL Analytical Queries, Window Functions & DBMS</b></li>
         </ul>
       </td>
     </tr>
@@ -305,24 +431,24 @@ def quick_eda(filepath):
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
 
-## <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Books/3D/books_3d.png" width="32"/> DSA & Problem-Solving Tracker
+## <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Books/3D/books_3d.png" width="34"/> **DSA & Algorithm Mastery Tracker**
 
 <div align="center">
 
-| Topic Module | Key Patterns Covered | Language | Status |
+| **Topic Module** | **Key Patterns Covered** | **Language** | **Status** |
 | :--- | :--- | :--- | :--- |
-| **Arrays & Hashing** | Two Pointers, Sliding Window, Prefix Sums | `C++` `Python` | ![Active](https://img.shields.io/badge/Practicing-00C853?style=flat-square) |
-| **Strings & Recursion** | Backtracking, Subsequences, Pattern Matching | `C++` `Python` | ![Active](https://img.shields.io/badge/Practicing-00C853?style=flat-square) |
-| **Linked Lists, Stacks & Queues** | Fast/Slow Pointers, Monotonic Stacks | `C++` | ![In Progress](https://img.shields.io/badge/In_Progress-4FACFE?style=flat-square) |
-| **Trees & Binary Search Trees** | DFS, BFS, Traversals, Balanced Trees | `C++` `Python` | ![In Progress](https://img.shields.io/badge/In_Progress-4FACFE?style=flat-square) |
-| **Graphs & Shortest Paths** | BFS/DFS, Dijkstra, Topological Sort | `C++` `Python` | ![Queued](https://img.shields.io/badge/Next_Up-7367F0?style=flat-square) |
-| **Dynamic Programming** | Memoization, Tabulation, Knapsack, LCS | `C++` | ![Queued](https://img.shields.io/badge/Next_Up-7367F0?style=flat-square) |
+| **Arrays & Hashing** | **Two Pointers, Sliding Window, Prefix Sums** | **C++ • Python** | **🟢 Practicing** |
+| **Strings & Recursion** | **Backtracking, Subsequences, Pattern Matching** | **C++ • Python** | **🟢 Practicing** |
+| **Linked Lists, Stacks & Queues** | **Fast/Slow Pointers, Monotonic Stacks** | **C++** | **🔵 In Progress** |
+| **Trees & Binary Search Trees** | **DFS, BFS, Traversals, Balanced Trees** | **C++ • Python** | **🔵 In Progress** |
+| **Graphs & Shortest Paths** | **BFS/DFS, Dijkstra, Topological Sort** | **C++ • Python** | **🟣 Next Up** |
+| **Dynamic Programming** | **Memoization, Tabulation, Knapsack, LCS** | **C++** | **🟣 Next Up** |
 
 </div>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
 
-## <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Snake/3D/snake_3d.png" width="32"/> Contribution Snake
+## <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Snake/3D/snake_3d.png" width="34"/> **Contribution Snake**
 
 <div align="center">
   <picture>
@@ -334,33 +460,33 @@ def quick_eda(filepath):
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
 
-## <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Trophy/3D/trophy_3d.png" width="32"/> GitHub Trophies
+## <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Trophy/3D/trophy_3d.png" width="34"/> **GitHub Trophies**
 
 <div align="center">
   <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=Hariom-Patel123&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1&column=6" width="96%" />
+    <img src="https://github-profile-trophy.vercel.app/?username=Hariom-Patel123&theme=radical&no-frame=true&no-bg=true&margin-w=6&row=1&column=6" width="96%" />
   </a>
 </div>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
 
-## <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Bar%20chart/3D/bar_chart_3d.png" width="32"/> GitHub Analytics Command Center
+## <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Bar%20chart/3D/bar_chart_3d.png" width="34"/> **GitHub Analytics Command Center**
 
 <div align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Hariom-Patel123&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F2FE&icon_color=7367F0&count_private=true" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hariom-Patel123&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F2FE&langs_count=8" />
+  <img height="182" src="https://github-readme-stats.vercel.app/api?username=Hariom-Patel123&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5D4&icon_color=F15BB5&count_private=true" />
+  <img height="182" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hariom-Patel123&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5D4&langs_count=8" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=Hariom-Patel123&theme=tokyonight&hide_border=true&background=0D1117&ring=00F2FE&fire=FF6B6B&currStreakLabel=00F2FE" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=Hariom-Patel123&theme=tokyonight&hide_border=true&background=0D1117&ring=00F5D4&fire=F15BB5&currStreakLabel=00F5D4" alt="GitHub Streak" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Hariom-Patel123&bg_color=0D1117&color=00F2FE&line=7367F0&point=FF6B6B&area=true&hide_border=true&custom_title=Hariom's%20Contribution%20Graph" width="98%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Hariom-Patel123&bg_color=0D1117&color=00F5D4&line=9B5DE5&point=F15BB5&area=true&hide_border=true&custom_title=Hariom's%20Contribution%20Graph" width="98%" />
 </div>
 
 <br/>
@@ -382,36 +508,46 @@ def quick_eda(filepath):
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Hariom-Patel123&theme=tokyonight&utcOffset=5.5" width="70%" />
 </div>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
+<br/>
 
-## <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Compass/3D/compass_3d.png" width="32"/> Student AI / ML & Data Analytics Roadmap
-
-### Phase 1 — Foundations & Data Wrangling
-- [x] **Python & C++ Core** — OOP, STL, modular programming & clean coding practices
-- [x] **NumPy Mastery** — Vectorized arrays, broadcasting, indexing & matrix algebra
-- [x] **Pandas Mastery** — DataFrames, Series, GroupBy, joins & missing-value pipelines
-
-### Phase 2 — Exploratory Data Analysis & Visualization
-- [x] **Statistical EDA** — Distributions, variance, correlation matrices & outlier analysis
-- [ ] **Visual Storytelling** — Publication-ready Matplotlib, Seaborn & interactive Plotly charts
-- [ ] **SQL for Analytics** — Window functions, CTEs & multi-table analytical queries
-
-### Phase 3 — Machine Learning & Computer Vision
-- [ ] **Supervised & Unsupervised ML** — Regression, Classification, Ensembles & Clustering in Scikit-Learn
-- [ ] **Deep Learning & Vision** — Neural Networks, CNNs & real-time inference with TensorFlow / PyTorch
-- [ ] **Model Optimization** — Hyperparameter tuning, cross-validation & evaluation metrics
-
-### Phase 4 — Deployment & Career Readiness
-- [ ] **End-to-End ML Apps** — Serving live models with Flask & modern web dashboards
-- [ ] **Open-Source & Kaggle** — Publishing clean EDA notebooks & competition pipelines
-- [ ] **Technical Internships** — Applying Python, SQL, DSA & ML in production environments
+<details align="center">
+<summary><b>🏆 Click to Expand: Live LeetCode Stats Card (Add Your Username)</b></summary>
+<br/>
+<div align="center">
+  <img src="https://leetcard.jacoblin.cool/YOUR-LEETCODE?theme=nord&font=Fira%20Code&ext=heatmap" alt="LeetCode Stats" />
+</div>
+</details>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
 
-## <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Light%20bulb/3D/light_bulb_3d.png" width="32"/> Dev Quote & Daily Break
+## <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Compass/3D/compass_3d.png" width="34"/> **AI / ML & Data Analytics Roadmap**
+
+### **Phase 1 — Foundations & Data Wrangling**
+- [x] **Python & C++ Core — OOP, STL, modular programming & clean problem solving**
+- [x] **NumPy Mastery — Vectorized arrays, broadcasting, indexing & matrix algebra**
+- [x] **Pandas Mastery — DataFrames, Series, GroupBy, joins & missing-value pipelines**
+
+### **Phase 2 — Exploratory Data Analysis & Visualization**
+- [x] **Statistical EDA — Distributions, variance, correlation matrices & outlier analysis**
+- [ ] **Visual Storytelling — Publication-ready Matplotlib, Seaborn & interactive Plotly charts**
+- [ ] **SQL for Analytics — Window functions, CTEs & multi-table analytical queries**
+
+### **Phase 3 — Machine Learning & Computer Vision**
+- [ ] **Supervised & Unsupervised ML — Regression, Classification, Ensembles & Clustering in Scikit-Learn**
+- [ ] **Deep Learning & Vision — Neural Networks, CNNs & real-time inference with TensorFlow & PyTorch**
+- [ ] **Model Optimization — Hyperparameter tuning, cross-validation & evaluation metrics**
+
+### **Phase 4 — Portfolio & Career Readiness**
+- [ ] **Kaggle & Open Source — Publishing reproducible EDA notebooks & ML competition pipelines**
+- [ ] **Interactive AI Demos — Showcasing trained computer vision & analytics models**
+- [ ] **Technical Internships — Applying Python, SQL, DSA & AI/ML to real-world datasets**
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
+
+## <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Light%20bulb/3D/light_bulb_3d.png" width="34"/> **Dev Quote & Daily Break**
 
 <div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Random Dev Quote" />
 </div>
 
 <br/>
@@ -426,43 +562,57 @@ def quick_eda(filepath):
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
 
-## <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Mobile%20phone/3D/mobile_phone_3d.png" width="32"/> Connect With Me
+## <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Mobile%20phone/3D/mobile_phone_3d.png" width="34"/> **Connect With Me**
 
 <div align="center">
-  <a href="https://github.com/Hariom-Patel123" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://linkedin.com/in/YOUR-LINKEDIN" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://kaggle.com/YOUR-KAGGLE" target="_blank">
-    <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" />
-  </a>
-  <a href="https://leetcode.com/YOUR-LEETCODE" target="_blank">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
-  </a>
-  <a href="https://hackerrank.com/YOUR-HACKERRANK" target="_blank">
-    <img src="https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black" />
-  </a>
-  <a href="https://geeksforgeeks.org/user/YOUR-GFG" target="_blank">
-    <img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" />
-  </a>
-  <a href="https://twitter.com/YOUR-TWITTER" target="_blank">
-    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" />
-  </a>
-  <a href="mailto:YOUR-EMAIL@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
+  <table>
+    <tr>
+      <td align="center" width="85">
+        <a href="https://github.com/Hariom-Patel123" target="_blank">
+          <img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons/icons/Github-Dark.svg" width="44" height="44" alt="GitHub" />
+        </a>
+      </td>
+      <td align="center" width="85">
+        <a href="https://linkedin.com/in/YOUR-LINKEDIN" target="_blank">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" width="44" height="44" alt="LinkedIn" />
+        </a>
+      </td>
+      <td align="center" width="85">
+        <a href="https://kaggle.com/YOUR-KAGGLE" target="_blank">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kaggle/kaggle-original.svg" width="44" height="44" alt="Kaggle" />
+        </a>
+      </td>
+      <td align="center" width="85">
+        <a href="https://leetcode.com/YOUR-LEETCODE" target="_blank">
+          <img src="https://cdn.simpleicons.org/leetcode/FFA116" width="44" height="44" alt="LeetCode" />
+        </a>
+      </td>
+      <td align="center" width="85">
+        <a href="https://hackerrank.com/YOUR-HACKERRANK" target="_blank">
+          <img src="https://cdn.simpleicons.org/hackerrank/00EA64" width="44" height="44" alt="HackerRank" />
+        </a>
+      </td>
+      <td align="center" width="85">
+        <a href="https://geeksforgeeks.org/user/YOUR-GFG" target="_blank">
+          <img src="https://cdn.simpleicons.org/geeksforgeeks/2F8D46" width="44" height="44" alt="GeeksforGeeks" />
+        </a>
+      </td>
+      <td align="center" width="85">
+        <a href="https://twitter.com/YOUR-TWITTER" target="_blank">
+          <img src="https://cdn.simpleicons.org/x/00F5D4" width="44" height="44" alt="X" />
+        </a>
+      </td>
+      <td align="center" width="85">
+        <a href="mailto:YOUR-EMAIL@gmail.com">
+          <img src="https://cdn.simpleicons.org/gmail/EA4335" width="44" height="44" alt="Gmail" />
+        </a>
+      </td>
+    </tr>
+  </table>
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://img.shields.io/badge/If%20you%20like%20my%20work%2C%20drop%20a%20%E2%AD%90%20on%20my%20repos!-7367F0?style=for-the-badge" alt="Star Callout" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF6B6B,35:7367F0,70:4FACFE,100:00F2FE&height=135&section=footer&text=Thanks%20for%20visiting!%20Keep%20Building%20%E2%9C%A8&fontSize=24&fontColor=ffffff&fontAlignY=66" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F15BB5,33:9B5DE5,66:00BBF9,100:00F5D4&height=140&section=footer&text=Thanks%20for%20visiting!%20Keep%20Building%20%E2%9C%A8&fontSize=24&fontColor=ffffff&fontAlignY=66" width="100%" />
 </div>
